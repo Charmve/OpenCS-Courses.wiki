@@ -24,7 +24,7 @@ Welcome to the OpenCS-Courses wiki!
 
 - [Summary](#summary)
 - [Curricular Guidelines](https://github.com/Charmve/OpenCS-Courses/blob/main/CURRICULAR_GUIDELINES.md)
-- [Help]]
+- [[Getting Help]]
 - [[FAQ]]
 - [Community](#community)
 - [Curriculum](#curriculum)
