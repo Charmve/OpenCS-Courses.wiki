@@ -85,6 +85,9 @@ just remember that you can't purchase success!
 - [[CONTRIBUTING]]
 
 <br>
-![keep learning](https://github.com/wolverinn/Waking-Up/raw/master/_v_images/20191228182659294_7488.jpg)
+<div align="center">
+    <img src="https://github.com/wolverinn/Waking-Up/raw/master/_v_images/20191228182659294_7488.jpg" width="200px" alt="keep learning">
+</div>
+
 <br>
 🚀 <strong>Anything in life worth doing is worth overdoing. Moderation is for cowards.</strong>
