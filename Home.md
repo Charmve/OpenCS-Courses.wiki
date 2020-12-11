@@ -86,7 +86,7 @@ just remember that you can't purchase success!
 
 <br>
 <div align="center">
-    <img src="https://github.com/wolverinn/Waking-Up/raw/master/_v_images/20191228182659294_7488.jpg" width="200px" alt="keep learning">
+    <img src="https://github.com/wolverinn/Waking-Up/raw/master/_v_images/20191228182659294_7488.jpg" alt="keep learning">
 </div>
 
 <br>
