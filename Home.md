@@ -84,3 +84,7 @@ just remember that you can't purchase success!
 - [Team](https://github.com/MaiweiAI)
 - [[CONTRIBUTING]]
 
+<br>
+![keep learning](https://github.com/wolverinn/Waking-Up/raw/master/_v_images/20191228182659294_7488.jpg)
+<br>
+🚀 <strong>Anything in life worth doing is worth overdoing. Moderation is for cowards.</strong>
