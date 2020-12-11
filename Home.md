@@ -23,10 +23,10 @@
 Welcome to the OpenCS-Courses wiki!
 
 - [Summary](#summary)
-- [Curricular Guidelines](https://github.com/Charmve/OpenCS-Courses/blob/main/CURRICULAR_GUIDELINES.md)
+- [[Curricular Guidelines]]
 - [[Getting Help]]
 - [[FAQ]]
-- [Community](#community)
+- [Community](https://github.com/Charmve/OpenCS-Courses/issues)
 - [Curriculum](#curriculum)
 
 ****
