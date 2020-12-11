@@ -27,7 +27,7 @@ Welcome to the OpenCS-Courses wiki!
 - [[Getting Help]]
 - [[FAQ]]
 - [Community](https://github.com/Charmve/OpenCS-Courses/issues)
-- [Curriculum](#curriculum)
+- [[Projects Architecture]]
 
 ****
 
@@ -35,7 +35,7 @@ Welcome to the OpenCS-Courses wiki!
 
 - [Code of Conduct](https://github.com/Charmve/OpenCS-Courses/blob/main/Code-of-Conduct.md)
 - [Change Log](https://github.com/Charmve/OpenCS-Courses/blob/main/CHANGELOG.md)
-- [Team](#team)
+- [Team](https://github.com/MaiweiAI)
 
 [[CONTRIBUTING]]
 
