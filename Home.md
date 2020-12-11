@@ -37,3 +37,5 @@ Welcome to the OpenCS-Courses wiki!
 - [Change Log](https://github.com/Charmve/OpenCS-Courses/blob/main/CHANGELOG.md)
 - [Team](#team)
 
+[[CONTRIBUTING]]
+
