@@ -1,4 +1,3 @@
-Welcome to the OpenCS-Courses wiki!
 
 # OpenCS-Courses
 <a href="https://github.com/Charmve" target="_blank">Charmve</a> | English | <a href="ReadmeChinese.md" target="_blank">Chinese</a>
@@ -20,10 +19,21 @@ Welcome to the OpenCS-Courses wiki!
   </a>
 </p>
 
-# Contents
+<br>
+Welcome to the OpenCS-Courses wiki!
 
 - [Summary](#summary)
+- [Curricular Guidelines](https://github.com/Charmve/OpenCS-Courses/blob/main/CURRICULAR_GUIDELINES.md)
+- [Help]]
+- [[FAQ]]
 - [Community](#community)
 - [Curriculum](#curriculum)
-- [Code of Conduct](#code-of-conduct)
+
+****
+
+## Contribute
+
+- [Code of Conduct](https://github.com/Charmve/OpenCS-Courses/blob/main/Code-of-Conduct.md)
+- [Change Log](https://github.com/Charmve/OpenCS-Courses/blob/main/CHANGELOG.md)
 - [Team](#team)
+
