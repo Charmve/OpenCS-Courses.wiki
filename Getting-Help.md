@@ -1,4 +1,3 @@
-# Getting Help
 ## Check the FAQ!
 Please check our [[Frequently Asked Questions]] to see if your question has been addressed.
 
