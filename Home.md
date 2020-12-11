@@ -4,7 +4,7 @@ Welcome to the OpenCS-Courses wiki!
 <a href="https://github.com/Charmve" target="_blank">Charmve</a> | English | <a href="ReadmeChinese.md" target="_blank">Chinese</a>
 
 <div align="center">
-    <img src="extras/Logo.png" width="200px">
+    <img src="https://github.com/Charmve/OpenCS-Courses/raw/main/extras/Logo.png" width="200px">
 </div>
 
 <h3 align="center">OpenCS: Top University Open CS Courses</h3>
